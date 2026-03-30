@@ -5,7 +5,7 @@
 }
 
 header{
-    background-color: #93c5f3;
+    background-color: #000000;
     width: 100%;
     padding: 20px;
     color: white;
@@ -41,7 +41,7 @@ th{
     border-bottom: 1px solid #ddd;
     padding: 8px;
     text-align: left;
-    background: #b60005;
+    background: #000000;
     color: white;
 }
 td{
@@ -85,7 +85,7 @@ input{
     border-radius: 5px;
 }
 button{
-    background-color: #b60005;
+    background-color: #000000;
     width: 100px;
     height: 40px;
     color: white;
